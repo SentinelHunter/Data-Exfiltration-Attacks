@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Local notes / scratch (keep sensitive hunt data out of the repo)
+scratch/
+*.local.md
+notes-*.md
+
+# Any accidental log/exports — never commit real telemetry
+*.pst
+*.evtx
+*.pcap
+*.csv
